@@ -1,0 +1,10 @@
+E:\Software projects\Other projects\SerialRender\tests\interop\target\debug\deps\packet_device-e797592c349aa854.d: C:\Users\pallo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\packet-device-0.1.0\src\lib.rs C:\Users\pallo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\packet-device-0.1.0\src\codec.rs C:\Users\pallo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\packet-device-0.1.0\src\error.rs C:\Users\pallo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\packet-device-0.1.0\src\parser.rs C:\Users\pallo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\packet-device-0.1.0\src\value.rs C:\Users\pallo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\packet-device-0.1.0\src\writer.rs
+
+E:\Software projects\Other projects\SerialRender\tests\interop\target\debug\deps\libpacket_device-e797592c349aa854.rmeta: C:\Users\pallo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\packet-device-0.1.0\src\lib.rs C:\Users\pallo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\packet-device-0.1.0\src\codec.rs C:\Users\pallo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\packet-device-0.1.0\src\error.rs C:\Users\pallo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\packet-device-0.1.0\src\parser.rs C:\Users\pallo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\packet-device-0.1.0\src\value.rs C:\Users\pallo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\packet-device-0.1.0\src\writer.rs
+
+C:\Users\pallo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\packet-device-0.1.0\src\lib.rs:
+C:\Users\pallo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\packet-device-0.1.0\src\codec.rs:
+C:\Users\pallo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\packet-device-0.1.0\src\error.rs:
+C:\Users\pallo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\packet-device-0.1.0\src\parser.rs:
+C:\Users\pallo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\packet-device-0.1.0\src\value.rs:
+C:\Users\pallo\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\packet-device-0.1.0\src\writer.rs:

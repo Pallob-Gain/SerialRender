@@ -1,0 +1,13 @@
+[package]
+name = "serialrender-interop-check"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+publish = false
+
+# A standalone verification executable; not part of the shipped applications.
+[workspace]
+
+[dependencies]
+packet-device = "=0.1.0"
+serialrender-protocol = { path = "../../crates/serialrender-protocol" }

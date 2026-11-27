@@ -1,0 +1,36 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/serialrender-protocol",
+    "crates/serialrender-core",
+    "crates/serialrender-transport",
+    "apps/serialrender-cli",
+    "apps/serialrender-desktop",
+]
+default-members = [
+    "crates/serialrender-protocol",
+    "crates/serialrender-core",
+    "crates/serialrender-transport",
+    "apps/serialrender-cli",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+license = "MIT"
+
+[workspace.dependencies]
+serialrender-protocol = { path = "crates/serialrender-protocol" }
+serialrender-core = { path = "crates/serialrender-core" }
+serialrender-transport = { path = "crates/serialrender-transport" }
+packet-device = "=0.1.0"
+serialport = "=4.10.1"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = { version = "1.0", features = ["float_roundtrip"] }
+clap = { version = "4.5", features = ["derive"] }
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+

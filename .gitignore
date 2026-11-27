@@ -1,0 +1,16 @@
+# Ignore Windows desktop configuration files (del /s /ah desktop.ini)
+**/desktop.ini
+
+# Rust and local build output
+/target/
+/.tools/
+/.artifacts/
+/.venv/
+**/.pio/
+**/examples/**/build/
+**/__pycache__/
+
+# Captures are user data, not source
+/recordings/
+*.sr.jsonl
+

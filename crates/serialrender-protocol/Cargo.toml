@@ -1,0 +1,10 @@
+[package]
+name = "serialrender-protocol"
+description = "Versioned telemetry messages shared by SerialRender hosts and firmware"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+serde.workspace = true

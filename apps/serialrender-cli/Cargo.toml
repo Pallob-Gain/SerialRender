@@ -1,0 +1,20 @@
+[package]
+name = "serialrender-cli"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "serialrender"
+path = "src/main.rs"
+
+[dependencies]
+serialrender-protocol.workspace = true
+serialrender-core.workspace = true
+serialrender-transport.workspace = true
+clap.workspace = true
+
+[dev-dependencies]
+packet-device.workspace = true
+
